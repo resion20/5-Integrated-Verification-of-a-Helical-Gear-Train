@@ -30,11 +30,6 @@ The goal of this work is to perform a rigorous end-to-end mechanical verificatio
 
 ---
 
-## 📄 Repository Contents
-* `Gearbox_Analysis_Report.pdf` — Full 33-page technical report with calculations, Haigh diagrams, gear checks, bearing life estimates, and summary tables.
-
----
-
 ## ⚙️ Key Engineering Concepts Applied
 * Machine Design & Mechanical Transmissions
 * Static & Infinite-Life Fatigue Analysis (Haigh Diagrams)
